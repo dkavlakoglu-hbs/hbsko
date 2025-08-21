@@ -1,0 +1,1436 @@
+@prefix cycAnnot: <http://sw.cyc.com/CycAnnotations_v1#> .
+@prefix skosxl: <http://www.w3.org/2008/05/skos-xl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix csw: <http://semantic-web.at/ontologies/csw.owl#> .
+@prefix freebase: <http://rdf.freebase.com/ns/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dbpedia: <http://dbpedia.org/resource/> .
+@prefix cyc: <http://sw.cyc.com/concept/> .
+@prefix tags: <http://www.holygoat.co.uk/owl/redwood/0.1/tags/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix opencyc: <http://sw.opencyc.org/concept/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ctag: <http://commontag.org/ns#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix swc: <http://schema.semantic-web.at/ppt/> .
+
+<https://librarydata.hbs.edu/HBSKOntology> a owl:Ontology;
+  swc:ResourceSeparator "/";
+  swc:identifier "HBSKOntology";
+  swc:BaseUrl "https://librarydata.hbs.edu";
+  swc:visible "PUBLIC";
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-01-27T20:59:07.332Z"^^xsd:dateTime;
+  dcterms:contributor <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:modified "2024-09-19T13:43:00.821Z"^^xsd:dateTime;
+  swc:hasLanguagePreference <urn:node1h09tvellx273619>, <urn:node1h09tvellx273618>;
+  swc:containsCustomType <https://librarydata.hbs.edu/HBSKOntology/Presentation>, <https://librarydata.hbs.edu/HBSKOntology/Semester>,
+    <https://librarydata.hbs.edu/HBSKOntology/Person>, <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession>,
+    <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>, <https://librarydata.hbs.edu/HBSKOntology/Event>,
+    <https://librarydata.hbs.edu/HBSKOntology/Topic>, <https://librarydata.hbs.edu/HBSKOntology/FacultyTitle>,
+    <https://librarydata.hbs.edu/HBSKOntology/HBSInitiative>, <https://librarydata.hbs.edu/HBSKOntology/Program>,
+    <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>, <https://librarydata.hbs.edu/HBSKOntology/FacultyRank>,
+    <https://librarydata.hbs.edu/HBSKOntology/Curriculum>, <https://librarydata.hbs.edu/HBSKOntology/Course>,
+    <https://librarydata.hbs.edu/HBSKOntology/PersonUnitEvent>, <https://librarydata.hbs.edu/HBSKOntology/Case>,
+    <https://librarydata.hbs.edu/HBSKOntology/PersonTitleEvent>, <https://librarydata.hbs.edu/HBSKOntology/Article>,
+    <https://librarydata.hbs.edu/HBSKOntology/WkArticle>, <https://librarydata.hbs.edu/HBSKOntology/Publications>,
+    <https://librarydata.hbs.edu/HBSKOntology/Book>, <https://librarydata.hbs.edu/HBSKOntology/PersonFieldEvent>,
+    <https://librarydata.hbs.edu/HBSKOntology/CaseMaterial>, <https://librarydata.hbs.edu/HBSKOntology/HBSAlum>,
+    <https://librarydata.hbs.edu/HBSKOntology/BookComponent>, <https://librarydata.hbs.edu/HBSKOntology/Organization>,
+    <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>, <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>,
+    <https://librarydata.hbs.edu/HBSKOntology/Industry>, <https://librarydata.hbs.edu/HBSKOntology/TeachingMaterial>,
+    <https://librarydata.hbs.edu/HBSKOntology/Geography>, <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>,
+    <https://librarydata.hbs.edu/HBSKOntology/Periodical>, <https://librarydata.hbs.edu/HBSKOntology/FieldOfStudy>,
+    <https://librarydata.hbs.edu/HBSKOntology/AlumniStory>, <https://librarydata.hbs.edu/HBSKOntology/AcademicUnit>;
+  swc:containsDirectedProperty <https://librarydata.hbs.edu/HBSKOntology/hasInitiativeAffiliation>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasRelatedInitiative>, <https://librarydata.hbs.edu/HBSKOntology/presentedAt>,
+    <https://librarydata.hbs.edu/HBSKOntology/aboutGeo>, <https://librarydata.hbs.edu/HBSKOntology/previousReleaseNotes>,
+    <https://librarydata.hbs.edu/HBSKOntology/involvesUnit>, <https://librarydata.hbs.edu/HBSKOntology/employedByUri>,
+    <https://librarydata.hbs.edu/HBSKOntology/involvesRank>, <https://librarydata.hbs.edu/HBSKOntology/participatesIn>,
+    <https://librarydata.hbs.edu/HBSKOntology/involvesPerson>, <https://librarydata.hbs.edu/HBSKOntology/occursIn>,
+    <https://librarydata.hbs.edu/HBSKOntology/aboutIndustry>, <https://librarydata.hbs.edu/HBSKOntology/locatedIn>,
+    <https://librarydata.hbs.edu/HBSKOntology/involvesTitle>, <https://librarydata.hbs.edu/HBSKOntology/involvesFieldOfStudy>;
+  swc:containsSymmetricProperty <https://librarydata.hbs.edu/HBSKOntology/sameAs>;
+  swc:containsPropertyWithInverse <https://librarydata.hbs.edu/HBSKOntology/hasCourseInstance>,
+    <https://librarydata.hbs.edu/HBSKOntology/relatedMaterial>, <https://librarydata.hbs.edu/HBSKOntology/hasMember>,
+    <https://librarydata.hbs.edu/HBSKOntology/publisherOf>, <https://librarydata.hbs.edu/HBSKOntology/aboutPerson>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasAuthor>, <https://librarydata.hbs.edu/HBSKOntology/includesPublication>,
+    <https://librarydata.hbs.edu/HBSKOntology/isContributorOf>, <https://librarydata.hbs.edu/HBSKOntology/hasInterest>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasContributor>, <https://librarydata.hbs.edu/HBSKOntology/isOrgSubjectOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasPrecursor>, <https://librarydata.hbs.edu/HBSKOntology/memberOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasHbsFacultyAuthor>, <https://librarydata.hbs.edu/HBSKOntology/aboutTopic>,
+    <https://librarydata.hbs.edu/HBSKOntology/assignmentOf>, <https://librarydata.hbs.edu/HBSKOntology/facultyUnitOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasAssignedCase>, <https://librarydata.hbs.edu/HBSKOntology/hasCourseSession>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasSuccessor>, <https://librarydata.hbs.edu/HBSKOntology/includesPresentation>,
+    <https://librarydata.hbs.edu/HBSKOntology/isInstructorOf>, <https://librarydata.hbs.edu/HBSKOntology/aboutOrganization>,
+    <https://librarydata.hbs.edu/HBSKOntology/authorOf>, <https://librarydata.hbs.edu/HBSKOntology/hasSponsor>,
+    <https://librarydata.hbs.edu/HBSKOntology/partOf>, <https://librarydata.hbs.edu/HBSKOntology/interestOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/featuredIn>, <https://librarydata.hbs.edu/HBSKOntology/isHbsFacultyAuthorOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasPart>, <https://librarydata.hbs.edu/HBSKOntology/isPersonSubjectOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/isTopicSubjectOf>, <https://librarydata.hbs.edu/HBSKOntology/hasInstructor>,
+    <https://librarydata.hbs.edu/HBSKOntology/sponsorOf>, <https://librarydata.hbs.edu/HBSKOntology/isSessionOfCourse>,
+    <https://librarydata.hbs.edu/HBSKOntology/features>, <https://librarydata.hbs.edu/HBSKOntology/precursorOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/relatedToCase>, <https://librarydata.hbs.edu/HBSKOntology/isInstanceOfCourse>,
+    <https://librarydata.hbs.edu/HBSKOntology/hasFacultyUnit>, <https://librarydata.hbs.edu/HBSKOntology/successorOf>,
+    <https://librarydata.hbs.edu/HBSKOntology/includedInPublication>, <https://librarydata.hbs.edu/HBSKOntology/hasPublisher>,
+    <https://librarydata.hbs.edu/HBSKOntology/relatedToEvent>;
+  swc:containsAttributeProperty <https://librarydata.hbs.edu/HBSKOntology/degree>, <https://librarydata.hbs.edu/HBSKOntology/storyType>,
+    <https://librarydata.hbs.edu/HBSKOntology/courseNumber>, <https://librarydata.hbs.edu/HBSKOntology/middleName>,
+    <https://librarydata.hbs.edu/HBSKOntology/displayName>, <https://librarydata.hbs.edu/HBSKOntology/description>,
+    <https://librarydata.hbs.edu/HBSKOntology/byLine>, <https://librarydata.hbs.edu/HBSKOntology/endYear>,
+    <https://librarydata.hbs.edu/HBSKOntology/lastName>, <https://librarydata.hbs.edu/HBSKOntology/mbaClassSession>,
+    <https://librarydata.hbs.edu/HBSKOntology/term>, <https://librarydata.hbs.edu/HBSKOntology/storyBody>,
+    <https://librarydata.hbs.edu/HBSKOntology/interestTopic>, <https://librarydata.hbs.edu/HBSKOntology/erAuthor>,
+    <https://librarydata.hbs.edu/HBSKOntology/endDate>, <https://librarydata.hbs.edu/HBSKOntology/suffix>,
+    <https://librarydata.hbs.edu/HBSKOntology/imageUrl>, <https://librarydata.hbs.edu/HBSKOntology/quickbaseId>,
+    <https://librarydata.hbs.edu/HBSKOntology/dateCreated>, <https://librarydata.hbs.edu/HBSKOntology/unitAffiliationType>,
+    <https://librarydata.hbs.edu/HBSKOntology/title>, <https://librarydata.hbs.edu/HBSKOntology/retiredCase>,
+    <https://librarydata.hbs.edu/HBSKOntology/legacyCaseIdentifier>, <https://librarydata.hbs.edu/HBSKOntology/year>,
+    <https://librarydata.hbs.edu/HBSKOntology/nonHbsContributor>, <https://librarydata.hbs.edu/HBSKOntology/source>,
+    <https://librarydata.hbs.edu/HBSKOntology/descriptionHtml>, <https://librarydata.hbs.edu/HBSKOntology/url>,
+    <https://librarydata.hbs.edu/HBSKOntology/authorNameString> .
+
+<urn:node1h09tvellx273619> a swc:LanguagePreference;
+  swc:languagePreferenceValue "en";
+  swc:languagePreferencePriority "1"^^xsd:int .
+
+<urn:node1h09tvellx273618> a swc:LanguagePreference;
+  swc:languagePreferenceValue "mis";
+  swc:languagePreferencePriority "0"^^xsd:int .
+
+<https://librarydata.hbs.edu/HBSKOntology/Presentation> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:07:06.387Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Publications>;
+  rdfs:label "Presentation" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Publications> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:05:27.011Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "Publications" .
+
+<https://librarydata.hbs.edu/HBSKOntology/CreativeWork> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T14:42:57.496Z"^^xsd:dateTime;
+  rdfs:comment "a manifestation of creative effort"@en;
+  rdfs:label "CreativeWork" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Semester> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:48:37.219Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "Semester" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Event> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-12T16:57:31.542Z"^^xsd:dateTime;
+  rdfs:label "Event" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Person> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-01-27T21:01:02.028Z"^^xsd:dateTime;
+  rdfs:label "Person" .
+
+<https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:49:53.768Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "CourseInstanceSession" .
+
+<https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2023-08-10T19:20:50.170Z"^^xsd:dateTime;
+  rdfs:label "HBSKReleaseNotes" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Topic> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T16:34:05.273Z"^^xsd:dateTime;
+  rdfs:label "Topic" .
+
+<https://librarydata.hbs.edu/HBSKOntology/FacultyTitle> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-04-24T16:30:15.097Z"^^xsd:dateTime;
+  rdfs:label "Faculty Title" .
+
+<https://librarydata.hbs.edu/HBSKOntology/HBSInitiative> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:51:45.130Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "HBSInitiative" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Organization> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-01-27T21:01:38.988Z"^^xsd:dateTime;
+  rdfs:label "Organization" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Program> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-10-25T14:41:55.076Z"^^xsd:dateTime;
+  rdfs:comment "Different from curriculum.";
+  rdfs:label "Program" .
+
+<https://librarydata.hbs.edu/HBSKOntology/HBSFaculty> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:58:34.310Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "HBSFaculty" .
+
+<https://librarydata.hbs.edu/HBSKOntology/FacultyRank> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-04-24T16:29:55.994Z"^^xsd:dateTime;
+  rdfs:label "Faculty Rank" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Curriculum> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:23:06.408Z"^^xsd:dateTime;
+  rdfs:comment "Different from Program which has an expected outcome like a certificate or degree.";
+  rdfs:label "Curriculum" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Course> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-11-22T12:49:08.997Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:comment "An educational course is a sequence of one or more educational events and/or creative works which aims to build knowledge, competence or ability of learners."@en;
+  rdfs:label "Course" .
+
+<https://librarydata.hbs.edu/HBSKOntology/PersonUnitEvent> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:40:44.683Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "PersonUnitEvent" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Case> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-11-17T20:40:00.585Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:comment """find a way to relate cases to other materials - enterprise data?  RIS data?
+"""@en;
+  rdfs:label "Case" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Course-Materials> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:01:17.639Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "CourseMaterials" .
+
+<https://librarydata.hbs.edu/HBSKOntology/PersonTitleEvent> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:31:26.657Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "PersonTitleEvent" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Article> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:06:47.119Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Publications>;
+  rdfs:label "Article" .
+
+<https://librarydata.hbs.edu/HBSKOntology/WkArticle> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-03-28T14:13:11.730Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Article>;
+  rdfs:label "WkArticle" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Book> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:05:49.375Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Publications>;
+  rdfs:label "Book" .
+
+<https://librarydata.hbs.edu/HBSKOntology/PersonFieldEvent> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:39:23.121Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "PersonFieldEvent" .
+
+<https://librarydata.hbs.edu/HBSKOntology/CaseMaterial> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-03-21T20:08:31.493Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "CaseMaterial" .
+
+<https://librarydata.hbs.edu/HBSKOntology/HBSAlum> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T11:58:49.061Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "HBSAlum" .
+
+<https://librarydata.hbs.edu/HBSKOntology/BookComponent> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-03-21T20:10:38.375Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Publications>;
+  rdfs:label "BookComponent" .
+
+<https://librarydata.hbs.edu/HBSKOntology/CourseInstance> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T19:22:53.505Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:comment "Instance of a course identified by semester and year in which that course occurs.  We need IDs for this from Matt."@en;
+  rdfs:label "CourseInstance" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Industry> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T16:34:29.495Z"^^xsd:dateTime;
+  rdfs:label "Industry" .
+
+<https://librarydata.hbs.edu/HBSKOntology/TeachingMaterial> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-03-21T20:09:14.759Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "TeachingMaterial" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Geography> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T16:33:41.041Z"^^xsd:dateTime;
+  rdfs:label "Geography" .
+
+<https://librarydata.hbs.edu/HBSKOntology/Periodical> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-03-15T18:49:28.149Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Publications>;
+  rdfs:comment "periodicals - represented with IDs or strings based on source"@en;
+  rdfs:label "Periodical" .
+
+<https://librarydata.hbs.edu/HBSKOntology/FieldOfStudy> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:38:26.574Z"^^xsd:dateTime;
+  rdfs:label "FieldOfStudy" .
+
+<https://librarydata.hbs.edu/HBSKOntology/AlumniStory> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-31T13:51:20.892Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Article>;
+  rdfs:label "AlumniStory" .
+
+<https://librarydata.hbs.edu/HBSKOntology/AcademicUnit> a owl:Class;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T11:59:21.933Z"^^xsd:dateTime;
+  rdfs:subClassOf <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "AcademicUnit" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasInitiativeAffiliation> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-08-08T12:26:57.988Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/HBSInitiative>;
+  rdfs:label "hasInitiativeAffiliation" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasRelatedInitiative> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:32:27.868Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/HBSInitiative>;
+  rdfs:label "hasRelatedInitiative" .
+
+<https://librarydata.hbs.edu/HBSKOntology/presentedAt> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-12T17:24:15.554Z"^^xsd:dateTime;
+  rdfs:label "presentedAt" .
+
+<https://librarydata.hbs.edu/HBSKOntology/aboutGeo> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-10-05T15:39:13.611Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Geography>;
+  rdfs:label "aboutGeo" .
+
+<https://librarydata.hbs.edu/HBSKOntology/previousReleaseNotes> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2023-08-10T19:22:43.828Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>;
+  rdfs:label "previousReleaseNotes" .
+
+<https://librarydata.hbs.edu/HBSKOntology/involvesUnit> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:44:18.654Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/PersonUnitEvent>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/AcademicUnit>;
+  rdfs:label "involvesUnit" .
+
+<https://librarydata.hbs.edu/HBSKOntology/employedByUri> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:35:04.258Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "employedByUri" .
+
+<https://librarydata.hbs.edu/HBSKOntology/involvesRank> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:42:53.812Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/PersonTitleEvent>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/FacultyRank>;
+  rdfs:label "involvesRank" .
+
+<https://librarydata.hbs.edu/HBSKOntology/participatesIn> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-08-08T13:20:19.291Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Program>;
+  rdfs:label "participatesIn" .
+
+<https://librarydata.hbs.edu/HBSKOntology/involvesPerson> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:42:08.225Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x84850;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "involvesPerson" .
+
+_:node1hrqoj2e5x84850 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x84851 .
+
+_:node1hrqoj2e5x84851 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/PersonFieldEvent>;
+  rdf:rest _:node1hrqoj2e5x84854 .
+
+_:node1hrqoj2e5x84854 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/PersonTitleEvent>;
+  rdf:rest _:node1hrqoj2e5x84855 .
+
+_:node1hrqoj2e5x84855 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/PersonUnitEvent> .
+
+<https://librarydata.hbs.edu/HBSKOntology/occursIn> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T19:29:59.400Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Semester>;
+  rdfs:label "occursIn" .
+
+<https://librarydata.hbs.edu/HBSKOntology/aboutIndustry> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-10-05T15:42:04.606Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Industry>;
+  rdfs:label "aboutIndustry" .
+
+<https://librarydata.hbs.edu/HBSKOntology/locatedIn> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T18:36:39.541Z"^^xsd:dateTime;
+  rdfs:label "locatedIn" .
+
+<https://librarydata.hbs.edu/HBSKOntology/involvesTitle> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:42:36.436Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/PersonTitleEvent>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/FacultyTitle>;
+  rdfs:label "involvesTitle" .
+
+<https://librarydata.hbs.edu/HBSKOntology/involvesFieldOfStudy> a owl:ObjectProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:43:48.856Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/PersonFieldEvent>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/FieldOfStudy>;
+  rdfs:label "involvesFieldOfStudy" .
+
+<https://librarydata.hbs.edu/HBSKOntology/sameAs> a owl:SymmetricProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-03-19T12:39:28.982Z"^^xsd:dateTime;
+  rdfs:label "sameAs" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasCourseInstance> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isInstanceOfCourse>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:20:46.943Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:comment "Object relation indicating pointing to specific instances of a course."@en;
+  rdfs:label "hasCourseInstance" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isInstanceOfCourse> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasCourseInstance>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:20:46.943Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdfs:comment "Object relation that indicates in what semester an instance of a course occurs. "@en;
+  rdfs:label "isInstanceOfCourse" .
+
+<https://librarydata.hbs.edu/HBSKOntology/relatedMaterial> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/relatedToCase>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:17:02.379Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "relatedMaterial" .
+
+<https://librarydata.hbs.edu/HBSKOntology/relatedToCase> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/relatedMaterial>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:17:02.380Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "relatedToCase" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasMember> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/memberOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:17:49.994Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range _:node1f1mnc0t6x69941;
+  rdfs:label "hasMember" .
+
+<https://librarydata.hbs.edu/HBSKOntology/memberOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasMember>;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:17:49.993Z"^^xsd:dateTime;
+  rdfs:domain _:node1f1mnc0t6x69938;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "memberOf" .
+
+_:node1f1mnc0t6x69938 a owl:Class;
+  owl:unionOf _:node1f1mnc0t6x69939 .
+
+_:node1f1mnc0t6x69939 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdf:rest _:node1f1mnc0t6x69940 .
+
+_:node1f1mnc0t6x69940 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Organization> .
+
+_:node1f1mnc0t6x69941 a owl:Class;
+  owl:unionOf _:node1f1mnc0t6x69942 .
+
+_:node1f1mnc0t6x69942 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdf:rest _:node1f1mnc0t6x69943 .
+
+_:node1f1mnc0t6x69943 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Organization> .
+
+<https://librarydata.hbs.edu/HBSKOntology/publisherOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasPublisher>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-17T15:29:06.835Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isPublisherOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasPublisher> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/publisherOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-17T15:29:06.834Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "hasPublisher" .
+
+<https://librarydata.hbs.edu/HBSKOntology/aboutPerson> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isPersonSubjectOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:26:57.402Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "aboutPerson" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isPersonSubjectOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/aboutPerson>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:26:57.402Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isPersonSubjectOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasAuthor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/authorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-17T15:28:09.198Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "hasAuthor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/authorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasAuthor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-17T15:28:09.198Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isAuthorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/includesPublication> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/includedInPublication>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:20:16.494Z"^^xsd:dateTime;
+  rdfs:label "includesPublication" .
+
+<https://librarydata.hbs.edu/HBSKOntology/includedInPublication> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/includesPublication>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:20:16.494Z"^^xsd:dateTime;
+  rdfs:label "includedInPublication" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isContributorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasContributor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:25:55.346Z"^^xsd:dateTime;
+  rdfs:label "isContributorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasContributor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isContributorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:25:55.345Z"^^xsd:dateTime;
+  rdfs:label "hasContributor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasInterest> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/interestOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-14T17:48:26.818Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range _:node1f32gr0jrx1175952;
+  rdfs:label "hasInterest" .
+
+<https://librarydata.hbs.edu/HBSKOntology/interestOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasInterest>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-14T17:48:26.820Z"^^xsd:dateTime;
+  rdfs:domain _:node1f32gr0jrx1175956;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:label "interestOf" .
+
+_:node1f32gr0jrx1175956 a owl:Class;
+  owl:unionOf _:node1f32gr0jrx1175957 .
+
+_:node1f32gr0jrx1175957 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Topic>;
+  rdf:rest _:node1f32gr0jrx1175958 .
+
+_:node1f32gr0jrx1175958 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Geography>;
+  rdf:rest _:node1f32gr0jrx1175959 .
+
+_:node1f32gr0jrx1175959 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Industry> .
+
+_:node1f32gr0jrx1175952 a owl:Class;
+  owl:unionOf _:node1f32gr0jrx1175953 .
+
+_:node1f32gr0jrx1175953 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Topic>;
+  rdf:rest _:node1f32gr0jrx1175954 .
+
+_:node1f32gr0jrx1175954 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Geography>;
+  rdf:rest _:node1f32gr0jrx1175955 .
+
+_:node1f32gr0jrx1175955 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Industry> .
+
+<https://librarydata.hbs.edu/HBSKOntology/isOrgSubjectOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/aboutOrganization>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:26:31.745Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isOrgSubjectOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/aboutOrganization> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isOrgSubjectOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:26:31.745Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "aboutOrganization" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasPrecursor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/precursorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T18:32:23.453Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "hasPrecursor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/precursorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasPrecursor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T18:32:23.454Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "precursorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasHbsFacultyAuthor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isHbsFacultyAuthorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-04-12T16:17:15.199Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:label "hasHbsFacultyAuthor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isHbsFacultyAuthorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasHbsFacultyAuthor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-04-12T16:17:15.200Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isHbsFacultyAuthorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/aboutTopic> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isTopicSubjectOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:23:49.314Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x396260;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Topic>;
+  rdfs:label "aboutTopic" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isTopicSubjectOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/aboutTopic>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-16T18:23:49.314Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Topic>;
+  rdfs:range _:node1hrqoj2e5x396267;
+  rdfs:label "isTopicSubjectOf" .
+
+_:node1hrqoj2e5x396267 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x396268 .
+
+_:node1hrqoj2e5x396268 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:node1hrqoj2e5x396269 .
+
+_:node1hrqoj2e5x396269 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession> .
+
+_:node1hrqoj2e5x396260 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x396261 .
+
+_:node1hrqoj2e5x396261 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:node1hrqoj2e5x396262 .
+
+_:node1hrqoj2e5x396262 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession> .
+
+<https://librarydata.hbs.edu/HBSKOntology/assignmentOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasAssignedCase>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:19:43.162Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession>;
+  rdfs:label "isAssignmentOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasAssignedCase> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/assignmentOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:19:43.162Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "hasAssignedCase" .
+
+<https://librarydata.hbs.edu/HBSKOntology/facultyUnitOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasFacultyUnit>;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:13:42.963Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "facultyUnitOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasFacultyUnit> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/facultyUnitOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:13:42.964Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "hasFacultyUnit" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasCourseSession> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isSessionOfCourse>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:18:40.430Z"^^xsd:dateTime;
+  rdfs:label "hasCourseSession" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isSessionOfCourse> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasCourseSession>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:18:40.430Z"^^xsd:dateTime;
+  rdfs:label "isSessionOfCourse" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasSuccessor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/successorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T18:31:38.433Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "hasSuccessor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/successorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasSuccessor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-11T18:31:38.435Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "successorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/includesPresentation> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/relatedToEvent>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:21:40.371Z"^^xsd:dateTime;
+  rdfs:label "includesPresentation" .
+
+<https://librarydata.hbs.edu/HBSKOntology/relatedToEvent> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/includesPresentation>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-08-24T15:21:40.371Z"^^xsd:dateTime;
+  rdfs:label "relatedToEvent" .
+
+<https://librarydata.hbs.edu/HBSKOntology/isInstructorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasInstructor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-09-28T14:52:42.388Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:label "isInstructorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasInstructor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/isInstructorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-09-28T14:52:42.388Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:label "hasInstructor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasSponsor> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/sponsorOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-18T23:32:58.336Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:label "hasSponsor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/sponsorOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasSponsor>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-18T23:32:58.336Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "sponsorOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/partOf> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/hasPart>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-04-26T12:37:04.269Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "partOf" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hasPart> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/partOf>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-04-26T12:37:04.269Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "hasPart" .
+
+<https://librarydata.hbs.edu/HBSKOntology/featuredIn> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/features>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-10T17:26:50.713Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:label "isFeaturedIn" .
+
+<https://librarydata.hbs.edu/HBSKOntology/features> a owl:ObjectProperty;
+  owl:inverseOf <https://librarydata.hbs.edu/HBSKOntology/featuredIn>;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-10T17:26:50.712Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:comment "Object property/predicate for HBS identified persons that are featured in HBS creative works.  "@en;
+  rdfs:label "features" .
+
+<https://librarydata.hbs.edu/HBSKOntology/degree> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:35:20.613Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSAlum>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment """For HBS alumni, includes the degree and the year (e.g., \"MBA 1985\")
+"""@en;
+  rdfs:label "degree" .
+
+<https://librarydata.hbs.edu/HBSKOntology/storyType> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:36:08.887Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/AlumniStory>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Alumni story category (e.g., \"Making A Difference\", \"Ideas\")"@en;
+  rdfs:label "storyType" .
+
+<https://librarydata.hbs.edu/HBSKOntology/courseNumber> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:24:17.024Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdfs:range xsd:integer;
+  rdfs:comment "The identifying number for a course taught at HBS."@en;
+  rdfs:label "courseNumber" .
+
+<https://librarydata.hbs.edu/HBSKOntology/middleName> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-17T19:46:19.614Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Middle name or middle initial of a person.  Middle initials should be followed by \".\""@en;
+  rdfs:label "middleName" .
+
+<https://librarydata.hbs.edu/HBSKOntology/displayName> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:05:55.295Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x157008;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "For front end implementation in cases where another label (different from what's in skos:prefLabel) is needed.  "@en;
+  rdfs:label "displayName" .
+
+_:node1hrqoj2e5x157008 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x157009 .
+
+_:node1hrqoj2e5x157009 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/HBSInitiative>;
+  rdf:rest _:node1hrqoj2e5x157010 .
+
+_:node1hrqoj2e5x157010 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Curriculum>;
+  rdf:rest _:node1hrqoj2e5x157011 .
+
+_:node1hrqoj2e5x157011 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdf:rest _:node1hrqoj2e5x157012 .
+
+_:node1hrqoj2e5x157012 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdf:rest _:node1hrqoj2e5x157013 .
+
+_:node1hrqoj2e5x157013 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdf:rest _:node1hrqoj2e5x157014 .
+
+_:node1hrqoj2e5x157014 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdf:rest _:node1hrqoj2e5x157017 .
+
+_:node1hrqoj2e5x157017 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:node1hrqoj2e5x157018 .
+
+_:node1hrqoj2e5x157018 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/FieldOfStudy> .
+
+<https://librarydata.hbs.edu/HBSKOntology/description> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:35:45.106Z"^^xsd:dateTime;
+  rdfs:domain _:node1h6b6brhgx42703;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "intro blurb or abstract"@en;
+  rdfs:label "description" .
+
+_:node1h6b6brhgx42703 a owl:Class;
+  owl:unionOf _:node1h6b6brhgx42704 .
+
+_:node1h6b6brhgx42704 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Curriculum>;
+  rdf:rest _:node1h6b6brhgx42705 .
+
+_:node1h6b6brhgx42705 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdf:rest _:node1h6b6brhgx42706 .
+
+_:node1h6b6brhgx42706 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:node1h6b6brhgx42707 .
+
+_:node1h6b6brhgx42707 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person> .
+
+<https://librarydata.hbs.edu/HBSKOntology/byLine> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-10T17:29:44.113Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/WkArticle>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "byLine" .
+
+<https://librarydata.hbs.edu/HBSKOntology/endYear> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T20:51:09.019Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "endYear" .
+
+<https://librarydata.hbs.edu/HBSKOntology/lastName> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:49:33.097Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "lastName" .
+
+<https://librarydata.hbs.edu/HBSKOntology/mbaClassSession> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:53:40.291Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession>;
+  rdfs:range xsd:integer;
+  rdfs:label "mbaClassSession" .
+
+<https://librarydata.hbs.edu/HBSKOntology/term> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:24:01.374Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x174045;
+  rdfs:range xsd:integer;
+  rdfs:comment "Academic term in which a course is taught.  Used now only for RC courses.  1 is used to indicate Fall and 2 is used to indicate Spring."@en;
+  rdfs:label "term" .
+
+_:node1hrqoj2e5x174045 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x174046 .
+
+_:node1hrqoj2e5x174046 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdf:rest _:node1hrqoj2e5x174049 .
+
+_:node1hrqoj2e5x174049 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CourseInstance> .
+
+<https://librarydata.hbs.edu/HBSKOntology/storyBody> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-10T16:46:04.894Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Body of the article in HTML"@en;
+  rdfs:label "storyBody" .
+
+<https://librarydata.hbs.edu/HBSKOntology/interestTopic> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:47:23.442Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "interestTopic" .
+
+<https://librarydata.hbs.edu/HBSKOntology/erAuthor> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-03-22T18:54:00.594Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/AlumniStory>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "erAuthor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/endDate> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:36:22.011Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:range xsd:date;
+  rdfs:label "endDate" .
+
+<https://librarydata.hbs.edu/HBSKOntology/suffix> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:37:30.138Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "name suffix, e.g. Jr., III"@en;
+  rdfs:label "suffix" .
+
+<https://librarydata.hbs.edu/HBSKOntology/imageUrl> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T16:07:44.986Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x167118;
+  rdfs:range rdfs:Resource;
+  rdfs:label "imageUrl" .
+
+_:node1hrqoj2e5x167118 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x167119 .
+
+_:node1hrqoj2e5x167119 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdf:rest _:node1hrqoj2e5x167120 .
+
+_:node1hrqoj2e5x167120 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/AlumniStory> .
+
+<https://librarydata.hbs.edu/HBSKOntology/quickbaseId> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-09-19T19:31:03.147Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:label "quickbaseId" .
+
+<https://librarydata.hbs.edu/HBSKOntology/dateCreated> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2023-08-10T19:26:57.429Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>;
+  rdfs:range xsd:date;
+  rdfs:label "dateCreated" .
+
+<https://librarydata.hbs.edu/HBSKOntology/unitAffiliationType> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-10-17T13:10:14.978Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/PersonUnitEvent>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Describes whether a faculty member's affiliation with an academic unit is \"Primary\" or \"Secondary\""@en;
+  rdfs:label "unitAffiliationType" .
+
+<https://librarydata.hbs.edu/HBSKOntology/title> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:37:52.065Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Title of publication.  Publications have titles but since 3rdi needs prefLabels the title and the prefLabel for creative works have the same value."@en;
+  rdfs:label "title" .
+
+<https://librarydata.hbs.edu/HBSKOntology/retiredCase> a owl:DatatypeProperty, owl:FunctionalProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-09-19T17:44:14.310Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range xsd:boolean;
+  rdfs:comment "Indicates that a case or other course material has been retired"@en;
+  rdfs:label "retiredCase" .
+
+<https://librarydata.hbs.edu/HBSKOntology/legacyCaseIdentifier> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-10-02T17:10:32.928Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:comment "Identifier used on retired cases, differs from RIS Product Number. Takes various formats (e.g., \"TR 198\", \"AR 1122 HARVARD\")."@en;
+  rdfs:label "Legacy Case Identifier" .
+
+<https://librarydata.hbs.edu/HBSKOntology/year> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-03-17T16:41:44.057Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:comment "Denotes calendar year.  CourseInstance"@en;
+  rdfs:label "year" .
+
+<https://librarydata.hbs.edu/HBSKOntology/nonHbsContributor> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-08-03T15:30:40.330Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "string showing name of unaffiliated co-authors"@en;
+  rdfs:label "nonHbsContributor" .
+
+<https://librarydata.hbs.edu/HBSKOntology/source> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-18T19:56:49.275Z"^^xsd:dateTime;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "source of the data, for internal use/debugging purposes"@en;
+  rdfs:label "source" .
+
+<https://librarydata.hbs.edu/HBSKOntology/descriptionHtml> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T19:17:26.426Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstanceSession>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "descriptionHtml" .
+
+<https://librarydata.hbs.edu/HBSKOntology/url> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T16:00:02.385Z"^^xsd:dateTime;
+  rdfs:domain _:8bf11595776c4a10bd830b5c5d3bb0f9690;
+  rdfs:range rdfs:Resource;
+  rdfs:comment "URL of the item"@en;
+  rdfs:label "url" .
+
+_:8bf11595776c4a10bd830b5c5d3bb0f9690 a owl:Class;
+  owl:unionOf _:8bf11595776c4a10bd830b5c5d3bb0f9691 .
+
+_:8bf11595776c4a10bd830b5c5d3bb0f9691 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:8bf11595776c4a10bd830b5c5d3bb0f9692 .
+
+_:8bf11595776c4a10bd830b5c5d3bb0f9692 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Organization> .
+
+<https://librarydata.hbs.edu/HBSKOntology/authorNameString> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-09-20T19:58:46.567Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:comment "Use for author name on publications, whether person is HBS faculty or not"@en;
+  rdfs:label "Author Name String" .
+
+<https://librarydata.hbs.edu/HBSKOntology> swc:containsAttributeProperty <https://librarydata.hbs.edu/HBSKOntology/nakedId>,
+    <https://librarydata.hbs.edu/HBSKOntology/briefDescription>, <https://librarydata.hbs.edu/HBSKOntology/citation>,
+    <https://librarydata.hbs.edu/HBSKOntology/version>, <https://librarydata.hbs.edu/HBSKOntology/courseCatalogUrl>,
+    <https://librarydata.hbs.edu/HBSKOntology/courseID>, <https://librarydata.hbs.edu/HBSKOntology/capIqId>,
+    <https://librarydata.hbs.edu/HBSKOntology/pubDate>, <https://librarydata.hbs.edu/HBSKOntology/dateModified>,
+    <https://librarydata.hbs.edu/HBSKOntology/caseNumber>, <https://librarydata.hbs.edu/HBSKOntology/facultyStatus>,
+    <https://librarydata.hbs.edu/HBSKOntology/contentType>, <https://librarydata.hbs.edu/HBSKOntology/jobTitle>,
+    <https://librarydata.hbs.edu/HBSKOntology/startDate>, <https://librarydata.hbs.edu/HBSKOntology/notes>,
+    <https://librarydata.hbs.edu/HBSKOntology/hciOrganizationId>, <https://librarydata.hbs.edu/HBSKOntology/storyLocation>,
+    <https://librarydata.hbs.edu/HBSKOntology/facultyAssignedProtagonistEthnicity>, <https://librarydata.hbs.edu/HBSKOntology/shortDescription>,
+    <https://librarydata.hbs.edu/HBSKOntology/profileUrl>, <https://librarydata.hbs.edu/HBSKOntology/sortString>,
+    <https://librarydata.hbs.edu/HBSKOntology/startYear>, <https://librarydata.hbs.edu/HBSKOntology/visibility>,
+    <https://librarydata.hbs.edu/HBSKOntology/wkArticleType>, <https://librarydata.hbs.edu/HBSKOntology/risId>,
+    <https://librarydata.hbs.edu/HBSKOntology/facultyAssignedProtagonistGender>, <https://librarydata.hbs.edu/HBSKOntology/position>,
+    <https://librarydata.hbs.edu/HBSKOntology/displayDate>, <https://librarydata.hbs.edu/HBSKOntology/academicYearDate>,
+    <https://librarydata.hbs.edu/HBSKOntology/firstName>, <https://librarydata.hbs.edu/HBSKOntology/subjectArea>,
+    <https://librarydata.hbs.edu/HBSKOntology/secureImageUrl>, <https://librarydata.hbs.edu/HBSKOntology/language>,
+    <https://librarydata.hbs.edu/HBSKOntology/risPeriodicalType>, <https://librarydata.hbs.edu/HBSKOntology/employedBy>;
+  rdfs:comment "1. Consider the blank node model for MBA RC Case-Course relation and maybe for Person-JobTitle-Org relations.";
+  rdfs:label "HBSK Ontology" .
+
+<https://librarydata.hbs.edu/HBSKOntology/nakedId> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-04-12T16:22:14.415Z"^^xsd:dateTime;
+  rdfs:domain _:node1hrqoj2e5x169505;
+  rdfs:label "nakedId" .
+
+_:node1hrqoj2e5x169505 a owl:Class;
+  owl:unionOf _:node1hrqoj2e5x169506 .
+
+_:node1hrqoj2e5x169506 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdf:rest _:node1hrqoj2e5x169507 .
+
+_:node1hrqoj2e5x169507 a rdf:List;
+  rdf:first <https://librarydata.hbs.edu/HBSKOntology/Person> .
+
+<https://librarydata.hbs.edu/HBSKOntology/briefDescription> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:56:26.989Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "briefDescription" .
+
+<https://librarydata.hbs.edu/HBSKOntology/citation> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-19T19:16:56.724Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "citation" .
+
+<https://librarydata.hbs.edu/HBSKOntology/version> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2023-08-10T19:24:01.499Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "version" .
+
+<https://librarydata.hbs.edu/HBSKOntology/courseCatalogUrl> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T21:00:31.431Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range rdfs:Resource;
+  rdfs:label "courseCatalogUrl" .
+
+<https://librarydata.hbs.edu/HBSKOntology/courseID> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:50:17.774Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "courseID" .
+
+<https://librarydata.hbs.edu/HBSKOntology/capIqId> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:38:47.724Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "ID associated with an organization in the S&P Capital IQ database; expected to be an integer preceded by \"IQ\" (e.g., \"IQ18511\")"@en;
+  rdfs:label "capIqId" .
+
+<https://librarydata.hbs.edu/HBSKOntology/pubDate> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:37:21.677Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range xsd:dateTime;
+  rdfs:comment "publication date of a creative work "@en;
+  rdfs:label "pubDate" .
+
+<https://librarydata.hbs.edu/HBSKOntology/dateModified> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2023-08-10T19:28:17.628Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSKReleaseNotes>;
+  rdfs:range xsd:date;
+  rdfs:label "dateModified" .
+
+<https://librarydata.hbs.edu/HBSKOntology/caseNumber> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:25:40.501Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range xsd:integer;
+  rdfs:label "caseNumber" .
+
+<https://librarydata.hbs.edu/HBSKOntology/facultyStatus> a owl:DatatypeProperty, owl:FunctionalProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/ewise>;
+  dcterms:created "2021-03-29T15:41:29.069Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSFaculty>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "facultyStatus" .
+
+<https://librarydata.hbs.edu/HBSKOntology/contentType> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:34:59.187Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Term from controlled list indicating the genre/format of the work"@en;
+  rdfs:label "contentType" .
+
+<https://librarydata.hbs.edu/HBSKOntology/jobTitle> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:34:06.736Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "jobTitle" .
+
+<https://librarydata.hbs.edu/HBSKOntology/startDate> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T19:35:47.066Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:range xsd:date;
+  rdfs:label "startDate" .
+
+<https://librarydata.hbs.edu/HBSKOntology/notes> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-19T19:30:37.499Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "currently used for IPS orgs notes"@en;
+  rdfs:label "notes" .
+
+<https://librarydata.hbs.edu/HBSKOntology/hciOrganizationId> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/aruskin>;
+  dcterms:created "2024-03-29T17:57:16.271Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Organization>;
+  rdfs:range xsd:string;
+  rdfs:comment "Identifier associated with this organization in the Health Care Initiative Salesforce system"@en;
+  rdfs:label "HCI Organization ID" .
+
+<https://librarydata.hbs.edu/HBSKOntology/storyLocation> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:36:23.490Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/AlumniStory>;
+  rdfs:comment "Alumni story site location (e.g., \"Bulletin\", \"Impact Story\")"@en;
+  rdfs:label "storyLocation" .
+
+<https://librarydata.hbs.edu/HBSKOntology/facultyAssignedProtagonistEthnicity> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-08-03T13:19:19.558Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "facultyAssignedProtagonistEthnicity" .
+
+<https://librarydata.hbs.edu/HBSKOntology/shortDescription> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:11:16.944Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/AlumniStory>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "shortDescription" .
+
+<https://librarydata.hbs.edu/HBSKOntology/profileUrl> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-28T15:22:30.825Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Resource;
+  rdfs:label "profileUrl" .
+
+<https://librarydata.hbs.edu/HBSKOntology/sortString> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:22:36.621Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "name string to sort by last, first, middle e.g. \"bazerman_max_h.\""@en;
+  rdfs:label "sortString" .
+
+<https://librarydata.hbs.edu/HBSKOntology/startYear> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T20:50:57.778Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Event>;
+  rdfs:label "startYear" .
+
+<https://librarydata.hbs.edu/HBSKOntology/visibility> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:37:30.450Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "visibility" .
+
+<https://librarydata.hbs.edu/HBSKOntology/wkArticleType> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-05-10T16:46:56.219Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/WkArticle>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment """Value from a controlled list:
+Book
+Cold Call Podcast
+First Look
+HBS Case
+In Practice
+Lessons from the Classroom
+Op-Ed
+Research & Ideas
+Research Event
+Sharpening Your Skills
+What Do You Think?
+Working Paper Summaries"""@en;
+  rdfs:label "wkArticleType" .
+
+<https://librarydata.hbs.edu/HBSKOntology/risId> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-05-18T19:57:15.330Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "risId" .
+
+<https://librarydata.hbs.edu/HBSKOntology/facultyAssignedProtagonistGender> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-21T17:56:19.123Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Course-Materials>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "facultyAssignedProtagonistGender" .
+
+<https://librarydata.hbs.edu/HBSKOntology/position> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-08-03T14:35:01.631Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "title/named professorship of HBS faculty, multi"@en;
+  rdfs:label "position" .
+
+<https://librarydata.hbs.edu/HBSKOntology/displayDate> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-03-18T17:06:35.622Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Date shown in a human readable/front end way.  Different from source to source. "@en;
+  rdfs:label "displayDate" .
+
+<https://librarydata.hbs.edu/HBSKOntology/academicYearDate> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:21:11.730Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "date label to indicate a full academic year - e.g. 2016-2017"@en;
+  rdfs:label "academicYearDate" .
+
+<https://librarydata.hbs.edu/HBSKOntology/firstName> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:49:23.981Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "firstName" .
+
+<https://librarydata.hbs.edu/HBSKOntology/subjectArea> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2023-02-03T21:23:37.820Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CourseInstance>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "For SC courses, the section of the catalog where the course appears."@en;
+  rdfs:label "subjectArea" .
+
+<https://librarydata.hbs.edu/HBSKOntology/secureImageUrl> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-09-27T16:12:11.611Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/HBSAlum>;
+  rdfs:range rdfs:Resource;
+  rdfs:label "secureImageUrl" .
+
+<https://librarydata.hbs.edu/HBSKOntology/language> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-02-16T16:37:08.435Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/CreativeWork>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "language" .
+
+<https://librarydata.hbs.edu/HBSKOntology/risPeriodicalType> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2022-02-11T12:30:26.047Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Periodical>;
+  rdfs:range rdfs:Literal;
+  rdfs:comment "Value from controlled list (\"Blog\", \"Journal\", \"Magazine\", \"Newsletter\", \"Newspaper\", \"Website\")"@en;
+  rdfs:label "risPeriodicalType" .
+
+<https://librarydata.hbs.edu/HBSKOntology/employedBy> a owl:DatatypeProperty;
+  dcterms:creator <https://hbs.poolparty.biz/user/dpopky>;
+  dcterms:created "2021-12-08T22:34:30.452Z"^^xsd:dateTime;
+  rdfs:domain <https://librarydata.hbs.edu/HBSKOntology/Person>;
+  rdfs:range rdfs:Literal;
+  rdfs:label "employedBy" .
